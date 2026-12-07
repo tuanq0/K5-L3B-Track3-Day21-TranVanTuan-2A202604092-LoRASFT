@@ -1,27 +1,20 @@
-# LAB 21 · Nhóm
+# LAB 21 · Nhóm XYZ
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: XYZ · Lớp:  L3B · Repo: K5-L3B-Track3-Day21-TranVanTuan-2A202604092-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Trần Văn Tuấn | 2A202604092 | All | có |
 
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
 
 # Cá nhân
 
 Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
 
-## NguyenVanA-2201234
+## TranVanTuan-2A202604092
 
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3
+- Đã làm gì: Thực hiện mask audit, phân tích các token được tính loss và phần tool result bị loại khỏi loss. Huấn luyện adapter LoRA live, sau đó so sánh công bằng base và adapted trên cùng task dev, cùng k = 3, và chạy regression trên contract SQL.export GGUF và round-trip.
+- Đóng góp: 100%
 
-## HoVaTen-MSSV
 
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
